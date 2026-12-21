@@ -1,5 +1,7 @@
 # URL Shortener
 
+![CI](https://github.com/Viswaltp/url-shortener/actions/workflows/ci.yml/badge.svg)
+
 A small Flask + Redis service, built to practice a full DevOps workflow.
 
 ## Run locally
